@@ -23,8 +23,11 @@ Custom Yocto 5.0 Scarthgap distribution for Raspberry Pi 3B: meta-layers/recipes
 ## 7. Bare-Metal STM32 Firmware & Dual-Stage OTA Bootloader *(unverified in Drive — empty `bootloader` folder found)*
 Custom linker scripts, startup assembly, CMSIS I2C/UART/DMA drivers on STM32F401CCU6, per profile.
 
-## 8. SUPARCO RESOLVE 2026 — Space-Flight OBDH Modules *(unverified — not found in Drive)*
-CCSDS Telecommand/CLTU generator with BCH encoding and LFSR randomization (PyQt6 GUI); CubeSat housekeeping telemetry, time-wheel scheduler, ECSS PUS packetizer, per profile.
+## 8. SUPARCO / RESOLVE Space Camp 2026 — CubeSat Flight Software (OBDH) — `suparco-spacecamp-obdh/`
+**4th Place out of 20 national qualifying teams**, Flight Software Hackathon, UET Lahore, 10 Oct 2026. Two-person ITU team: Furqan (OBDH/flight software) + Muhammad Nouman (Edge AI payload, credited to him). Experiment 04: CCSDS telecommand CLTU generator (PUS packet, TC frame, BCH(63,56), LFSR randomization, PyQt6 GUI, verification testbench). Experiment 05: OBDH housekeeping telemetry manager (5 subsystems, multi-rate scheduling, ECSS PUS packetization, safety interlocks, dashboard). Code, both experiment reports, extracted diagrams/GUI screenshots and participation certificate included; the joint team presentation is not reproduced (it also contains the teammate's ML work).
+
+## 9. Professional Experience (Powersoft19) — `professional-experience/`
+High-level descriptions only (no client code/documents): SolusGuard panic-button uplift, Industrial Scientific Cobain/SafeCore safety platforms, Aeroqual PDI, AccuFIT audit, RGX IAR/wolfSSL migration, Yocto Embedded Linux.
 
 ## University semester projects (added 2026-12-19, per Furqan's approval)
 - **Smart Irrigation System** — `smart-irrigation-system/`: Raspberry Pi 3 + Proteus, soil-moisture/temperature/rain sensing, LCD driver, relay pump control.
